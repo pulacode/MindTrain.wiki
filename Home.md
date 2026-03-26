@@ -7,3 +7,5 @@ cognitive and memory abilities of the target population.
 ### PLEASE NOTE 
 1. No data is stored. The application stores all information on the local device. Any information provided in the app are not persisted in a database or a server. All information provided during a user session is erased automatically when the session ends or the app is closed. 
 2. This app is only for educational purposes.
+
+For any questions or comments regarding the app, please reach out to meghnapulacode@gmail.com
